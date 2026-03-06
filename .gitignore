@@ -1,0 +1,21 @@
+# 前端依赖（必加）
+node_modules/
+
+# 前端编译产物
+dist/
+build/
+.env
+
+# Java/后端相关
+target/
+*.jar
+*.war
+
+# IDE 配置文件（比如IDEA/Eclipse）
+.idea/
+*.iml
+.vscode/
+
+# 日志和缓存
+*.log
+.DS_Store
